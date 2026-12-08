@@ -1,7 +1,7 @@
 # Math Auto-Grader
 
 ![tests](https://github.com/mehtar25/math-autograder/actions/workflows/tests.yml/badge.svg)
-![python](https://img.shields.io/badge/python-3.9%2B-blue)
+![python](https://img.shields.io/badge/python-3.10%2B)
 ![dependencies](https://img.shields.io/badge/dependencies-none-brightgreen)
 
 A command-line tool that grades numeric answers to math quizzes. It accepts every reasonable way a student writes the same number, applies a per-question tolerance, **recognises common mistakes and gives partial credit for them**, and writes grades, per-question feedback and a class summary.
@@ -24,7 +24,7 @@ Answers can use fractions, decimals, scientific notation (`1.5e3`), `pi`/`π`, `
 
 ## Quick start
 
-No packages to install. Python 3.9+ only.
+No packages to install. Python 3.10+ only.
 
 ```bash
 git clone https://github.com/mehtar25/math-autograder.git
@@ -123,7 +123,7 @@ autograder/
 python -m unittest discover -s tests -t .
 ```
 
-32 tests cover answer parsing (including rejecting code), each mistake type, tolerance rules, input validation and an end-to-end run of the CLI on the sample class. GitHub Actions runs them on Python 3.9 to 3.13 for every push.
+32 tests cover answer parsing (including rejecting code), each mistake type, tolerance rules, input validation and an end-to-end run of the CLI on the sample class. GitHub Actions runs them on Python 3.10 to 3.13 for every push.
 
 ## Ideas for next steps
 
