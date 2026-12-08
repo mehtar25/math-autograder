@@ -7,7 +7,7 @@ name = "math-autograder"
 version = "1.0.0"
 description = "Grade numeric math answers with tolerance, mistake detection and partial credit."
 readme = "README.md"
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 license = { text = "MIT" }
 authors = [{ name = "Rahil Mehta" }]
 dependencies = []
